@@ -13,3 +13,6 @@ to do:
 * gchem_init_vari.F
 * gchem_init_fixed.F
 * gchem_forcing_sep.F
+
+To update in bats folder
+* BATS_VARS.h is currently copied from BLING
