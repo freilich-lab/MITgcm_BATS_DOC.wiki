@@ -13,6 +13,7 @@ completed:
 to do:
 * gchem_output.F
 * gchem_init_vari.F
+* bats_bio.f --- need to update other functions to track cellular C, N, and P separately
 
 To update in bats folder
 * BATS_VARS.h is currently copied from BLING
