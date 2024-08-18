@@ -6,12 +6,12 @@ The current version of the code is a simplified implementation and does not use 
 completed:
 * gchem_readparms.F
 * GCHEM.h
+* gchem_init_fixed.F
 
 to do:
 * gchem_tr_register.F
 * gchem_output.F
 * gchem_init_vari.F
-* gchem_init_fixed.F
 * gchem_forcing_sep.F
 
 To update in bats folder
