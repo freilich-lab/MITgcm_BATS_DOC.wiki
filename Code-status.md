@@ -18,6 +18,7 @@ to do:
 * update other functions to track cellular C, N, and P separately
 * update Tdat to use model temperature (in bats_bio.f)
 * update rlt to light (in bats_bio.f)
+* might not need to track DVMZ c, n, and p separately
 
 To update in bats folder
 * BATS_VARS.h is currently copied from BLING
