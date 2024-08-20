@@ -15,7 +15,6 @@ completed:
 to do:
 * gchem_init_vari.F (check initialization)
 * find bioparams file to read in
-* update Tdat to use model temperature (in bats_bio.f)
 * might not need to track DVMZ c, n, and p separately
 
 To update in bats folder
