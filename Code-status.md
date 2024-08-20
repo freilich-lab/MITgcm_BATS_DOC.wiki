@@ -12,9 +12,11 @@ completed:
 * gchem_forcing_sep.F
 
 to do:
-* gchem_init_vari.F
-* bats_bio.f --- need to update other functions to track cellular C, N, and P separately
+* gchem_init_vari.F (check initialization)
+* bats_bio.f
 * find bioparams file to read in
+* update other functions to track cellular C, N, and P separately
+* update Tdat to use model temperature (in bats_bio.f)
 
 To update in bats folder
 * BATS_VARS.h is currently copied from BLING
